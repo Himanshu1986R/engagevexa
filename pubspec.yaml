@@ -1,0 +1,40 @@
+name: engagevexa_flutter
+description: >-
+  EngageVexa Flutter SDK: consent-aware product analytics, sessions, screen
+  tracking and push-token registration for Android, iOS and web apps.
+version: 0.1.0
+homepage: https://github.com/Himanshu1986R/engagevexa
+repository: https://github.com/Himanshu1986R/engagevexa
+issue_tracker: https://github.com/Himanshu1986R/engagevexa/issues
+topics:
+  - analytics
+  - engagement
+  - push-notifications
+  - privacy
+  - consent
+
+platforms:
+  android:
+  ios:
+  web:
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  path: ^1.9.0
+  shared_preferences: ^2.3.0
+  sqflite: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  material_ui: ^1.1.0
+  sqflite_common_ffi: ^2.3.0
+
+flutter:
